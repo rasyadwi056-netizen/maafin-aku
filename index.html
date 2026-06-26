@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Errika Putri Aprilia ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+overflow-x:hidden;
+background:linear-gradient(135deg,#ffd6e7,#ffeef5,#ffcce0);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+/* Background */
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(255,255,255,.4),transparent 40%),
+radial-gradient(circle at 80% 80%,rgba(255,255,255,.3),transparent 35%);
+pointer-events:none;
+}
+
+/* Falling Hearts */
+
+.heart{
+position:fixed;
+top:-20px;
+font-size:22px;
+animation:fall linear forwards;
+opacity:.8;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+opacity:0;
+}
+}
+
+/* Flowers */
+
+.flower{
+position:fixed;
+top:-20px;
+font-size:24px;
+animation:flowerFall linear forwards;
+pointer-events:none;
+}
+
+@keyframes flowerFall{
+to{
+transform:translateY(110vh) rotate(540deg);
+opacity:0;
+}
+}
+
+.container{
+width:100%;
+padding:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* Envelope */
+
+.envelope{
+width:320px;
+height:210px;
+background:#ff8fb6;
+position:relative;
+border-radius:10px;
+cursor:pointer;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+transition:.5s;
+}
+
+.envelope:hover{
+transform:scale(1.03);
+}
+
+.flap{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#ff72a8;
+clip-path:polygon(0 0,50% 55%,100% 0);
+transform-origin:top;
+transition:1s;
+z-index:3;
+}
+
+.text-front{
+position:absolute;
+bottom:35px;
+width:100%;
+text-align:center;
+font-weight:bold;
+color:white;
+font-size:20px;
+z-index:4;
+}
+
+.card{
+display:none;
+max-width:700px;
+background:rgba(255,255,255,.88);
+backdrop-filter:blur(8px);
+padding:30px;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.2);
+animation:fade .8s;
+text-align:center;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+font-family:'Great Vibes',cursive;
+font-size:55px;
+color:#ff4f8f;
+margin-bottom:20px;
+}
+
+#typing{
+font-size:18px;
+line-height:1.9;
+color:#555;
+white-space:pre-wrap;
+text-align:left;
+min-height:250px;
+}
+
+.signature{
+margin-top:30px;
+font-family:'Great Vibes';
+font-size:42px;
+color:#ff4f8f;
+}
+
+button{
+margin-top:35px;
+padding:16px 35px;
+border:none;
+border-radius:40px;
+background:#ff4f8f;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 10px 20px rgba(255,79,143,.4);
+}
+
+button:hover{
+transform:scale(1.08);
+background:#ff2c75;
+}
+
+#bouquet{
+display:none;
+font-size:90px;
+margin-top:25px;
+animation:pop .8s infinite alternate;
+}
+
+@keyframes pop{
+to{
+transform:scale(1.08);
+}
+}
+
+.footer{
+margin-top:18px;
+color:#777;
+font-size:14px;
+}
+
+@media(max-width:600px){
+
+.envelope{
+width:280px;
+height:190px;
+}
+
+h1{
+font-size:45px;
+}
+
+#typing{
+font-size:16px;
+}
+
+button{
+width:100%;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="envelope" id="envelope">
+<div class="flap" id="flap"></div>
+<div class="text-front">
+💌 Klik Untuk Membuka
+</div>
+</div>
+
+<div class="card" id="card">
+
+<h1>Untuk Errika Putri Aprilia ❤️</h1>
+
+<div id="typing"></div>
+
+<div id="bouquet">
+💐
+</div>
+
+<button onclick="promiseBtn()">
+💖 Aku Janji Berubah
+</button>
+
+<div class="signature">
+Dengan penuh penyesalan,<br>
+❤️ Aku
+</div>
+
+<div class="footer">
+Semoga kamu mau memberikan satu kesempatan lagi.
+</div>
+
+</div>
+
+</div>
+
+<audio id="bgm" loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+const envelope=document.getElementById("envelope");
+const flap=document.getElementById("flap");
+const card=document.getElementById("card");
+const typing=document.getElementById("typing");
+const bouquet=document.getElementById("bouquet");
+const music=document.getElementById("bgm");
+
+const text=`Hai Errika Putri Aprilia ❤️,
+
+Aku minta maaf yang sebesar-besarnya.
+
+Maafin aku karena sifat kekanak-kanakanku.
+Maafin aku yang kemarin tiba-tiba ngambek nggak jelas.
+
+Aku sadar sikapku sudah bikin kamu kecewa dan mungkin capek menghadapi aku.
+
+Aku benar-benar menyesal.
+
+Aku nggak ingin kehilangan orang yang begitu berarti dalam hidupku.
+
+Aku ingin belajar menjadi pribadi yang lebih dewasa, lebih sabar, lebih mengerti perasaanmu, dan lebih menghargai setiap usaha yang kamu lakukan.
+
+Aku tahu meminta maaf saja mungkin belum cukup.
+Karena itu aku ingin membuktikannya lewat perubahan, bukan hanya lewat kata-kata.
+
+Terima kasih karena sudah hadir dalam hidupku.
+
+Semoga kamu masih mau membuka hatimu untukku.
+
+Aku sayang kamu. ❤️`;
+
+function typeWriter(){
+
+let i=0;
+
+function typingEffect(){
+
+if(i<text.length){
+
+typing.innerHTML+=text.charAt(i);
+i++;
+
+setTimeout(typingEffect,35);
+
+}else{
+
+bouquet.style.display="block";
+
+}
+
+}
+
+typingEffect();
+
+}
+
+envelope.onclick=()=>{
+
+flap.style.transform="rotateX(180deg)";
+
+setTimeout(()=>{
+
+envelope.style.display="none";
+card.style.display="block";
+music.play().catch(()=>{});
+typeWriter();
+
+},700);
+
+};
+
+function promiseBtn(){
+
+alert("❤️ Aku akan berusaha menjadi pribadi yang lebih dewasa dan membuktikan semuanya lewat tindakan. Terima kasih sudah mau membaca surat ini.");
+
+for(let i=0;i<20;i++){
+createHeart();
+}
+
+}
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(18+Math.random()*25)+"px";
+
+heart.style.animationDuration=(4+Math.random()*4)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+function createFlower(){
+
+const flower=document.createElement("div");
+
+flower.className="flower";
+
+const arr=["🌸","🌷","🌹","💮","🌺"];
+
+flower.innerHTML=arr[Math.floor(Math.random()*arr.length)];
+
+flower.style.left=Math.random()*100+"vw";
+
+flower.style.animationDuration=(6+Math.random()*4)+"s";
+
+document.body.appendChild(flower);
+
+setTimeout(()=>{
+flower.remove();
+},10000);
+
+}
+
+setInterval(createHeart,700);
+setInterval(createFlower,900);
+
+</script>
+
+</body>
+</html>
